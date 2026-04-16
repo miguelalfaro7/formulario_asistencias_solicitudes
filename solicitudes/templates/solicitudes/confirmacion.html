@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}Confirmación de Solicitud{% endblock %}
+
+{% block content %}
+    <div class="card-header">
+        <h1>Confirmación de Solicitud</h1>
+        <p>Tu solicitud se ha enviado satisfactoriamente. Pronto la revisaremos y daremos respuesta.</p>
+    </div>
+    <div class="card-body">
+        <div class="chip">Solicitud recibida</div>
+        <p class="confirmation-text">La solicitud se envió correctamente y está siendo procesada. Puedes regresar y completar otro trámite si lo necesitas.</p>
+        <div class="form-actions">
+            <a class="submit-button" href="/solicitudes/">Enviar otra solicitud</a>
+            <a class="small-link" href="/asistencia/">Ir a asistencia</a>
+        </div>
+    </div>
+{% endblock %}

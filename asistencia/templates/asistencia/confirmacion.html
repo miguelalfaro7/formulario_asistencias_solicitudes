@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}Confirmación de Asistencia{% endblock %}
+
+{% block content %}
+    <div class="card-header">
+        <h1>Confirmación de Asistencia</h1>
+        <p>Tu registro se ha guardado correctamente. Gracias por confirmar tu asistencia.</p>
+    </div>
+    <div class="card-body">
+        <div class="chip">Registro exitoso</div>
+        <p class="confirmation-text">La asistencia se registró correctamente en el sistema y ya está disponible para consulta en el panel administrativo.</p>
+        <div class="form-actions">
+            <a class="submit-button" href="/asistencia/">Registrar otra asistencia</a>
+            <a class="small-link" href="/solicitudes/">Ir a solicitudes</a>
+        </div>
+    </div>
+{% endblock %}
